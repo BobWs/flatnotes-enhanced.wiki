@@ -277,5 +277,5 @@ Currently, folder operations are mouse/touch based. Planned shortcuts:
 ## See Also
 
 - [Note Management](Note-Management) - Moving to archive/trash
-- [Search](Search) - Finding notes across all folders
-- [Settings](Settings) - Customizing default sort order
+- [Search & Filtering](Search-&-Filtering) - Finding notes across all folders
+- [Settings & Customization](Settings-&-Customization) - Customizing default sort order
