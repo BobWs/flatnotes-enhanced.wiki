@@ -306,7 +306,7 @@ EDITOR
 ## See Also
 
 - [Getting Started & Installation](Getting-Started-&-Installation) - First-time setup
-- [Search & Filtering](Search) - Advanced search techniques
+- [Search & Filtering](Search-&-Filtering) - Advanced search techniques
 - [Folders & Organization](Folders-&-Organization) - Organizing by folder
 - [Tags System](Tags-System) - Organizing by tag
 - [Settings & Customization](Settings-&-Customization) - Customizing your experience
