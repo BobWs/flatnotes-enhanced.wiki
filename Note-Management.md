@@ -480,4 +480,4 @@ Currently, note management uses button clicks. **Planned shortcuts:**
 - [Folders & Organization](Folders-&-Organization) - Managing note locations
 - [Tags System](Tags-System) - Using #pin, #archived, and other tags
 - [Bookmarks Feature](Tags-System#pinning) - In-depth bookmark management
-- [Search & Filtering](Search) - Finding archived/trashed notes
+- [Search & Filtering](Search-&-Filtering) - Finding archived/trashed notes
