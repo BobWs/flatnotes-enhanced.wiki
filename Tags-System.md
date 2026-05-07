@@ -379,6 +379,6 @@ The system builds hierarchy based on exact path matches.
 ## See Also
 
 - [Folders & Organization](Folders-&-Organization) - File structure vs thematic tags
-- [Search](Search) - Advanced tag filtering with boolean operators
-- [Settings](Settings) - Customizing tag colors and appearance
+- [Search & Filtering](Search-&-Filtering) - Advanced tag filtering with boolean operators
+- [Settings & Customization](Settings-&-Customization) - Customizing tag colors and appearance
 - [Note Management](Note-Management) - Using special tags like `#pin` and `#archived`
