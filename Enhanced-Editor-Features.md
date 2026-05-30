@@ -486,5 +486,5 @@ For implementation details, see [[Technical Design#Architecture]]
 
 - [Settings & Customization](Settings-&-Customization) - Configure highlight colors and callouts
 - [Note Management](Note-Management) - Using templates in your notes
-- [Search & Filtering](Search) - Finding notes to link to
+- [Search & Filtering](Search-&-Filtering) - Finding notes to link to
 - [Attachments Page](Enhanced-Editor-Features#file-attachments) - Detailed attachment management
