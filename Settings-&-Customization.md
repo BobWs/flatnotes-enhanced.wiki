@@ -851,5 +851,5 @@ Settings are not permanent:
 
 - [Callout Blocks](Tags-System#callouts) - Using callouts in your notes
 - [Tags System](Tags-System) - Understanding tag colors in context
-- [Enhanced Editor](Enhanced-Editor) - Using highlights in the editor
+- [Enhanced Editor](Enhanced-Editor-Features) - Using highlights in the editor
 - [Search & Filtering](Search-&-Filtering) - How sort order affects search results
