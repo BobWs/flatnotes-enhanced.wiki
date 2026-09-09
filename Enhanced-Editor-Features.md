@@ -322,13 +322,19 @@ on multiple lines
 
 ```markdown
 > [!note]
+>
 > This is a note callout
+> Important: There always needs to be an empty line (with >) between the callout header (e.g., [!note]) and the body.
 
 > [!warning]
+>
 > This is a warning
+> Important: There always needs to be an empty line (with >) between the callout header (e.g., [!warning]) and the body.
 
 > [!custom-type] Optional Title
+>
 > Custom callout with color and icon
+> Important: There always needs to be an empty line (with >) between the callout header (e.g., [!custom-type]) and the body.
 ```
 
 ---
