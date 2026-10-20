@@ -232,7 +232,7 @@ services:
     volumes:
       - ./data:/data
     environment:
-      TZ: "Europe/Amsterdam"
+      TZ: "Europe/Berlin"
       FLATNOTES_AUTH_TYPE: "password"
       FLATNOTES_USERNAME: "user"
       FLATNOTES_PASSWORD: "changeMe!"
