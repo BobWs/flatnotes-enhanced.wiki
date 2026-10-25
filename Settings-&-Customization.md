@@ -1,6 +1,7 @@
 # ⚙️ Settings & Customization
 
-Flatnotes-Enhanced gives you complete control over the look and feel of your note-taking experience. The Settings page is organized into six tabs, each handling a specific aspect of customization: callouts, appearance, advanced styling, tags, task icons, and personal preferences.
+Flatnotes-Enhanced gives you complete control over the look and feel of your note-taking experience.
+The Settings page is organized into nine tabs: Callouts, Appearance, Advanced, Tags, Task Icons, Searches, Preferences, Branding, and Maintenance.
 
 ## Accessing Settings
 
@@ -21,13 +22,19 @@ Callouts are special formatted boxes with custom icons and colors:
 
 ```markdown
 > [!note]
+> 
 > This is a note-type callout with an icon and custom color.
+> Important: There always needs to be an empty line (with >) between the callout header (e.g., [!note]) and the body.
 
 > [!warning]
+>
 > This is a warning — appears in the custom warning color.
+> Important: There always needs to be an empty line (with >) between the callout header (e.g., [!note]) and the body.
 
 > [!custom-type] Title
+>
 > Custom callout with your defined styling.
+> Important: There always needs to be an empty line (with >) between the callout header (e.g., [!note]) and the body.
 ```
 
 ### Built-in Callout Types
@@ -71,18 +78,22 @@ Once saved, use your custom callouts with the syntax:
 
 ```markdown
 > [!type]
+> (always add an empty row)
 > Your content here
 
 > [!type] Optional Title
+> 
 > Your content here
 ```
 
 **Example:**
 ```markdown
 > [!pro]
+>
 > Use keyboard shortcuts to work faster!
 
 > [!gotcha] Watch Out!
+>
 > This feature doesn't work with mobile devices.
 ```
 
@@ -436,70 +447,54 @@ With custom colors enabled, each marker displays as a colored icon.
 
 ---
 
+## 🔎 Searches Tab
+
+Create, edit, delete, and reorder saved search queries. Saved searches can be run directly from the Settings page or, optionally, from a collapsible section in the folder sidebar.
+
+### Managing Saved Searches
+
+Each saved search stores:
+- **Name** – a label for the query (e.g. “Work Notes”)
+- **Query** – the search string (e.g. `tags:work`)
+- **Sort order** – optional default sort applied when the search runs
+
+**Actions available:**
+- **Create** – add a new saved search
+- **Edit** – change the name, query, or sort order
+- **Delete** – remove a saved search
+- **Run** – execute the search immediately from Settings
+- **Reorder** – drag and drop to change the order
+
+### Showing Saved Searches in the Sidebar
+
+To make saved searches available from the folder sidebar:
+
+1. Go to **Settings → Preferences**
+2. Toggle **“Show saved searches in sidebar”** ON
+3. Saved searches appear in a collapsible section below your folders
+
+> **Note:** Saved searches store the exact query string. The substring-search preference does not alter saved queries.
+
+---
+
 ## 👤 Preferences Tab
 
-Personal account and behavior settings.
+Account and behaviour settings, laid out in a two-column grid. Each row covers a related group of options.
 
-### Display Name
+### Account Preferences
 
-- **Field**: Text input for your name
-- **Display location**: Shown in the app header/navbar
-- **Leave blank**: App shows default text
-- **Use case**: Multi-user scenarios or branded installations
-
-### Avatar
-
-**Upload an Image:**
-1. Click **"Upload image"** button
-2. Select an image file (JPG, PNG, GIF, etc.)
-3. Avatar displays as a circular profile picture in the header
-4. Click **"Remove avatar"** to delete it and revert to icon
-
-**Tips:**
-- Small file size recommended (100KB or less)
-- Square images work best (auto-cropped to circle)
-- PNG for transparency, JPG for photos
-
-### Default Note Sort
-
-How notes appear in search results and list views.
-
-| Option | Behavior |
-|--------|----------|
-| App default | Server-determined sort order |
-| Last modified | Newest modified notes first |
-| Title A–Z | Alphabetical by title |
-| Relevance | Search score (most relevant first) |
-
-**Best choice depends on your workflow:**
-- **Last modified**: Good for active projects (always see what you just edited)
-- **Title**: Good for reference notes (organized alphabetically)
-- **Relevance**: Good for search-heavy workflows
-
-### Note Preview on Hover
-
-**When enabled:**
-- Click the eye icon next to notes in the sidebar
-- A popup preview appears showing the note content
-- Preview includes all formatting (highlights, callouts, tables, etc.)
-
-**When disabled:**
-- Eye icon doesn't appear
-- Saves visual space in the sidebar
-
-**Toggle**: Checkbox in Preferences tab
-
-### Button Labels
-
-**When enabled:**
-- Buttons show both icon and text label (e.g., "Edit", "Delete", "Restore")
-
-**When disabled:**
-- Buttons show only icons (saves space, assumes you know the icons)
-
-**Best for:**
-- **Enabled**: New users, users with accessibility needs
-- **Disabled**: Power users, mobile/smaller screens
+- **Display name** – shown in the app header. Leave blank to use the default.
+- **Avatar** 
+  - **Upload an Image:**
+    1. Click **"Upload image"** button
+    2. Select an image file (JPG, PNG, GIF, etc.)
+    3. Avatar displays as a circular profile picture in the header
+    4. Click **"Remove avatar"** to delete it and revert to icon
+  **Tips:**
+    - Small file size recommended (100KB or less)
+    - Square images work best (auto-cropped to circle)
+    - PNG for transparency, JPG for photos  
+- **TOTP QR code** – only visible when `FLATNOTES_AUTH_TYPE=totp`. Opens the authenticator setup QR code.
 
 ### Custom Home Note
 
@@ -538,6 +533,134 @@ Set any note as your personal landing page when Flatnotes-Enhanced opens.
 - [[Board Meeting Notes]]
 - [[Q1 Planning]]
 ```
+
+### Default Note View
+
+Choose the reading width applied to notes:
+
+| Option | Width |
+|--------|-------|
+| Normal | 999px |
+| Wide | 1440px |
+| Full Screen | 100% |
+
+
+### Default Note Sort
+
+How notes appear in search results and list views.
+
+| Option | Behavior |
+|--------|----------|
+| App default | Server-determined sort order |
+| Last modified | Newest modified notes first |
+| Title A–Z | Alphabetical by title |
+| Title Z–A | Alphabetical descending |
+| Relevance | Search score (most relevant first) |
+
+**Best choice depends on your workflow:**
+- **Last modified**: Good for active projects (always see what you just edited)
+- **Title**: Good for reference notes (organized alphabetically)
+- **Relevance**: Good for search-heavy workflows
+
+### Show Button Labels
+
+**When enabled:**
+- Buttons show both icon and text label (e.g., "Edit", "Delete", "Restore")
+
+**When disabled:**
+- Buttons show only icons (saves space, assumes you know the icons)
+
+**Best for:**
+- **Enabled**: New users, users with accessibility needs
+- **Disabled**: Power users, mobile/smaller screens
+
+### Note Preview on Hover
+
+**When enabled:**
+- Click the eye icon next to notes in the sidebar
+- A popup preview appears showing the note content
+- Preview includes all formatting (highlights, callouts, tables, etc.)
+
+**When disabled:**
+- Eye icon doesn't appear
+- Saves visual space in the sidebar
+
+**Toggle**: in Preferences tab
+
+### Show Saved Searches in Sidebar
+
+- **ON** – saved searches appear in a collapsible section below folders in the folder sidebar
+- **OFF** – saved searches are accessible only from Settings → Searches
+
+Requires at least one saved search to be configured.
+
+### Enable Offline Caching (PWA)
+
+- **ON** – the app caches previously viewed notes and assets for read-only offline access. Requires the PWA to be installed from the browser.
+- **OFF** – no API caching. The service worker still registers for installability.
+
+When offline, an amber banner appears. Cache clears automatically when the feature is disabled. See the [README’s PWA section](https://github.com/BobWs/flatnotes-enhanced#pwa-offline-access) for installation steps.
+
+### Hide Frontmatter in View & Preview
+
+- **ON** – YAML (`---`) and TOML (`+++`) frontmatter blocks at the top of a note are stripped from the rendered view and preview popup. The file on disk is never modified.
+- **OFF** – frontmatter renders as-is.
+
+Tags placed above the frontmatter (`#pin`, `#archived`) are preserved.
+
+### Substring Search by Default
+
+- **ON** – search terms are automatically treated as substring queries (e.g. `alph` becomes `*alph*`). Works with tags, folders, saved searches, boolean operators, and quoted phrases.
+- **OFF** – exact-match behaviour (default).
+
+Existing wildcards (`*`, `?`) and `tags:` prefixes are preserved.
+
+### Date Format
+
+Two dropdowns control how dates appear throughout the app:
+
+- **Locale** – language/region for date formatting (e.g. English GB, English US, German, French, Dutch, and others)
+- **Date Style** – Short, Medium, or Long, with example previews shown for each option
+- **Live preview** – a row below the dropdowns updates as you change locale or style, showing the current date in the selected format
+
+Date formatting applies to search results, note lists, archive, trash, bookmarks, templates, and the Maintenance tab.
+
+---
+
+## 🎨 Branding Tab
+
+Rebrand your instance without touching code. Changes apply live across the app, including the login page.
+
+### Branding Options
+
+| Option | Description |
+|--------|-------------|
+| **Name** | Replaces the app name in the browser tab title and beside the logo |
+| **Accent colour** | Drives buttons, links, highlights, and the tinted favicon |
+| **Logo** | Replaces the default mark on login and home pages (SVG, PNG, JPG, WebP, GIF, ICO) |
+| **Favicon** | Replaces the browser tab icon |
+
+### Name and Logo Together
+
+- Both set: the name displays **beside** the logo
+- Name only: replaces the built-in wordmark
+- Logo only: displays alone
+
+### Environment Variable Overrides
+
+| Variable | Effect |
+|----------|--------|
+| `FLATNOTES_BRAND_NAME` | Overrides the UI name. The Name field is disabled with an explanatory note. |
+| `FLATNOTES_BRAND_ACCENT` | Overrides the UI accent colour. The Accent field is disabled. |
+
+Logo and favicon are UI-only; there is no environment variable equivalent.
+
+### Reset
+
+Click **Reset to defaults** to revert name, accent colour, logo, and favicon to stock Flatnotes-Enhanced.
+
+> **Note:** Logo and favicon are stored under `.flatnotes/brand/` and served through public endpoints (`/api/brand/logo`, `/api/brand/favicon`) so they appear on the login page before authentication.
+
 ---
 
 ## 🔧 Maintenance Tab
@@ -589,6 +712,8 @@ Quick overview of your note collection:
 These numbers update when you click **"Refresh"**.
 
 ### About & System Info
+
+> **Security note (v1.18.2):** Attachment and branding responses now include `X-Content-Type-Options: nosniff`. HTML, SVG, and XML attachments additionally receive a sandboxing `Content-Security-Policy`. Images, PDFs, text files, and downloads behave as before. SVG images embedded in notes render as before.
 
 Three-column information display showing:
 

@@ -337,6 +337,17 @@ on multiple lines
 > Important: There always needs to be an empty line (with >) between the callout header (e.g., [!custom-type]) and the body.
 ```
 
+## 📋 Copy Button on Code Blocks
+
+Every code block in the note viewer has a one-click copy button in the bottom-right corner.
+
+- Click the copy icon to copy the code block content to your clipboard.
+- The button shows a checkmark for 1.5 seconds after copying.
+- Works on HTTPS, HTTP, and localhost (with an HTTP clipboard fallback).
+- Trailing whitespace is trimmed from the copied content (v1.16.1); leading indentation is preserved.
+
+> **Note (v1.18.1):** Code blocks with angle brackets (e.g. `<genre>`) inside unhighlighted fenced or indented blocks now display literally. HTML entities typed inside such blocks (e.g. `&lt;`) render as literal text. Code blocks with a supported highlighting language were not affected.
+
 ---
 
 ## ⌨️ Keyboard Shortcuts in Editor

@@ -165,11 +165,12 @@ The search page is your main way to find notes across folders and tags.
 
 ## 🎨 Theme Switching
 
-Change between light, dark, and automatic themes:
+Change between light, dark, automatic & 16 predefined themes:
 
 1. Click the **menu icon** (≡)
-2. Click **"Light theme"**, **"Dark theme"**, or **"System theme"**
-3. Choice is saved and persists across sessions
+2. Click **Theme** to open the Theme Picker panel
+3. Choose from 16 predefined themes grouped by family (Default, Dracula, Catppuccin, Gruvbox, Nord, Solarized, Tokyo Night, One)
+4. Selection applies instantly and persists across sessions
 
 ### Theme Options
 

@@ -33,6 +33,17 @@ Type any word or phrase to search through all notes:
 - Note content (body text)
 - Note tags (unless your query includes quotes)
 
+### Substring Search Toggle
+
+An opt-in preference (Settings → Preferences) enables automatic substring matching:
+
+- When ON: search terms are wrapped with wildcards (e.g. `alph` → `*alph*`).
+- Works with tags, folders, saved searches, boolean operators, and quoted phrases.
+- Preserves existing wildcards (`*`, `?`) and `tags:` prefixes.
+- When OFF (default): exact-match behaviour.
+
+> **Note:** Saved searches store the exact query string; they are not affected by the toggle.
+
 ---
 
 ## 🏷️ Tag Filtering

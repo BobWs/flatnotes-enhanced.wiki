@@ -4,6 +4,9 @@ Flatnotes-Enhanced can be deployed in two ways: Docker (recommended, easiest) or
 
 > **Note:** This is a community fork with limited support. For issues with the original Flatnotes, refer to the [original Flatnotes documentation](https://github.com/Dullage/flatnotes).
 
+
+> **Security upgrade recommended:** Version 1.18.2 fixes four privately reported security issues, including cross-site scripting in the note viewer and path traversal in note paths. Upgrading is strongly recommended for every installation. No configuration or database changes are required.
+
 ---
 
 ## Prerequisites
@@ -172,7 +175,7 @@ Configure Flatnotes-Enhanced behavior with environment variables.
 FLATNOTES_AUTH_TYPE=none
 ```
 
-**`read_only`** — View-only access. Cannot create/edit notes.
+**`read_only`** — View-only access. Cannot create/edit notes. As of v1.18.2, state-changing API routes (settings, backup, restore, trash, archive-delete, sharing) return `403` for write requests. View-only share links continue to work.
 
 ```env
 FLATNOTES_AUTH_TYPE=read_only
@@ -420,6 +423,8 @@ Common causes:
 - Container is stopped gracefully (not killed)
 
 ### Upgrading to a Newer Version
+
+> **Upgrading from a version before 1.18.2?** No action is required beyond pulling the new image. The security fixes are automatic. If you use `FLATNOTES_AUTH_TYPE=read_only`, verify that any external scripts or integrations that relied on previously unblocked write routes are updated.
 
 **With Docker Compose:**
 

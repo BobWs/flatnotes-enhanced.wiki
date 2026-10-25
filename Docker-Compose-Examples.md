@@ -3,7 +3,8 @@
 Complete Docker Compose examples for common Flatnotes-Enhanced deployment scenarios. If you're brand new, start with the [Getting Started & Installation](Getting-Started-&-Installation) page — this page assumes you already know you want Compose.
 
 > **Notes that apply to every example below:**
-> - All examples use `dockerbobw/flatnotes-enhanced:latest`. Pin to a specific version (e.g. `:v1.18.1`) if you prefer controlled upgrades.
+> **Security note:** Version 1.18.2 hardens attachment and branding responses, and enforces read-only mode at the API level. No compose file changes are needed. If you use `FLATNOTES_AUTH_TYPE=read_only`, state-changing requests now return `403`.
+> - All examples use `dockerbobw/flatnotes-enhanced:latest`. Pin to a specific version (e.g. `:v1.18.2`) if you prefer controlled upgrades.
 > - The `/data` volume holds your notes **and** the `.flatnotes` folder (database, branding, backups). Back this up.
 > - Multi-arch image: works on `linux/amd64` and `linux/arm64` (Synology, Raspberry Pi, Apple Silicon).
 > - The `version:` key is no longer needed in `compose.yml` — it's deprecated in Compose v2.
@@ -276,7 +277,7 @@ docker compose pull
 docker compose up -d
 ```
 
-To pin a version instead of following `latest`, change the image tag (e.g. `:v1.18.1`). See the [README's Tags list](https://github.com/BobWs/flatnotes-enhanced#tags) for version history.
+To pin a version instead of following `latest`, change the image tag (e.g. `:v1.18.2`). See the [README's Tags list](https://github.com/BobWs/flatnotes-enhanced#tags) for version history.
 
 ---
 
