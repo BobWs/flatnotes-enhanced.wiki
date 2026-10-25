@@ -6,7 +6,7 @@ Welcome to the Flatnotes-Enhanced wiki. Flatnotes-Enhanced is a self-hosted Mark
 
 - **[Getting Started & Installation](Getting-Started-&-Installation)** — Docker, manual installation, environment variables, first login
 - **[Docker Compose Examples](Docker-Compose-Examples)** — Secrets, SSO, reverse proxy, Synology/NAS deployments
-- **[Multi-Instance Setup](MULTI_INSTANCE)** — Run work and personal instances on the same server
+- **[Multi-Instance Setup](Multi-Instance-Setup)** — Run work and personal instances on the same server
 
 ## 📚 Feature Guides
 
