@@ -25,8 +25,8 @@ Welcome to the Flatnotes-Enhanced wiki. Flatnotes-Enhanced is a self-hosted Mark
 - [Shared Notes](Shared-Notes) — Token-based note sharing with read-only or edit permissions, passwords, and expiry
 - [Showcase Mode](Showcase-Mode) — Public read-only presentation layer (`FLATNOTES_SEARCH_DISABLED=true`)
 - [Frontmatter](Frontmatter) — Hide YAML/TOML metadata blocks in view and preview
-- [Custom Branding](Settings-&-Customization) — Rename the instance, set an accent colour, upload a logo and favicon
-- [Themes](Settings-&-Customization) — 16 predefined colour themes
+- [Custom Branding](Settings-&-Customization#-branding-tab) — Rename the instance, set an accent colour, upload a logo and favicon
+- [Themes](Settings-&-Customization#theme-selector) — 16 predefined colour themes
 
 ## 📝 About Flatnotes-Enhanced
 

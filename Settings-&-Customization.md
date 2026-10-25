@@ -875,6 +875,30 @@ The Maintenance tab uses a responsive two-column design:
 
 ---
 
+### Theme Selector
+
+The theme picker (Navbar/hamburger → Theme) replaces the old Light/Dark/System cycle button. It offers 16 predefined themes grouped by family:
+
+| Family | Themes |
+|--------|--------|
+| Default | Light, Dark, System |
+| Dracula | Dracula, Dracula Alucard |
+| Catppuccin | Latte, Frappé, Macchiato, Mocha |
+| Gruvbox | Light, Dark |
+| Nord | Nord |
+| Solarized | Light, Dark |
+| Tokyo Night | Tokyo Night, Storm, Light |
+| One | One Dark, One Light |
+
+- Click any theme to apply instantly; no page reload needed.
+- Selection persists in `localStorage` (key: `fn_theme`).
+- Old Light/Dark preferences migrate automatically on first load.
+- A custom accent colour set in Branding overrides every theme's brand colour.
+
+> **Note:** The `body.theme-*` class applies the theme's CSS variables. Existing `.dark`-scoped styles continue to work.
+
+---
+
 ## 💾 Saving Settings
 
 Each tab has its own **"Save"** button. After customizing:
