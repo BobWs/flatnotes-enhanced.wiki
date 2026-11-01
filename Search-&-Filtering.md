@@ -42,7 +42,7 @@ An opt-in preference (Settings → Preferences) enables automatic substring matc
 - Preserves existing wildcards (`*`, `?`) and `tags:` prefixes.
 - When OFF (default): exact-match behaviour.
 
-> [NOTE]
+> [!NOTE]
 > Saved searches store the exact query string; they are not affected by the toggle.
 
 ---
@@ -144,7 +144,7 @@ Enclose multiple words in quotes to search for exact phrases:
 "project deadline" → Exact phrase only
 ```
 
-> [NOTE]
+> [!NOTE]
 > When using quotes, tag fields are excluded from search (only title and content are searched).
 
 ### Combining Tag and Text Filters

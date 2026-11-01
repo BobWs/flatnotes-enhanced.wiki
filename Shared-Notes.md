@@ -18,7 +18,7 @@ This page covers creating, managing, and revoking share links, plus the security
 | **Admin page** | `/shares` — lists every active link across all notes |
 | **Revocation** | Individual links, or all links for a note at once |
 
-> [NOTE]
+> [!NOTE]
 > **Requires login.** Sharing is a feature of the authenticated app. It is not available in Showcase Mode, and share routes are excluded from the PWA cache so revoked links never work offline.
 
 ---
@@ -34,7 +34,7 @@ This page covers creating, managing, and revoking share links, plus the security
 5. Optionally add a **password**. This is bcrypt-hashed before storage.
 6. Copy the generated link and send it.
 
-> [NOTE]
+> [!NOTE]
 > **The link is shown once at creation.** Store or send it immediately — raw tokens are never persisted, only their SHA-256 hashes.
 
 ### What a Recipient Sees

@@ -65,7 +65,7 @@ Restored to: work/report
 
 ### Permanently Deleting from Trash
 
-> [WARNING]
+> [!WARNING]
 > **Warning**: This action cannot be undone!
 
 **Delete One Note:**
@@ -129,7 +129,7 @@ Tags added: #archived
 
 ### Permanently Deleting from Archive
 
-> [WARNING]
+> [!WARNING]
 > **Warning**: Cannot be undone!
 
 **Delete One Note:**

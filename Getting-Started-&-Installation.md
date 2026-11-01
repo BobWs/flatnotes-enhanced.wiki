@@ -332,7 +332,7 @@ If exposing Flatnotes-Enhanced to the internet, use HTTPS via a reverse proxy:
 - **Caddy** — Simple, auto-HTTPS
 - **Nginx Proxy Manager** — GUI-based setup
 
-> [NOTE]
+> [!NOTE]
 > HTTPS matters for more than confidentiality: SSO callback URLs and the clipboard API both expect a secure context.
 
 ### Enable Two-Factor Authentication (TOTP)
@@ -430,6 +430,7 @@ Common causes:
 
 ### Upgrading to a Newer Version
 
+> [!NOTE]
 > **Upgrading from a version before 1.18.2?** No action is required beyond pulling the new image. The security fixes are automatic. If you use `FLATNOTES_AUTH_TYPE=read_only`, verify that any external scripts or integrations that relied on previously unblocked write routes are updated.
 
 **With Docker Compose:**

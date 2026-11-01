@@ -2,7 +2,7 @@
 
 Showcase Mode turns a Flatnotes-Enhanced instance into a clean, read-only viewer for a public audience. It is intended for sharing curated notes, documentation, or blog-style content.
 
-> [WARNING]
+> [!WARNING]
 > It is **not** a security control. It is a UI-level restriction that hides editing, search, and administrative features.
 
 ---
