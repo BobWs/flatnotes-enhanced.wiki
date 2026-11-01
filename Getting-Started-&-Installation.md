@@ -2,9 +2,10 @@
 
 Flatnotes-Enhanced can be deployed in two ways: Docker (recommended, easiest) or manual installation (for developers). This guide covers both options.
 
-> **Note:** This is a community fork with limited support. For issues with the original Flatnotes, refer to the [original Flatnotes documentation](https://github.com/Dullage/flatnotes).
+> [!NOTE]
+> This is a community fork with limited support. For issues with the original Flatnotes, refer to the [original Flatnotes documentation](https://github.com/Dullage/flatnotes).
 
-
+> [!IMPORTANT]
 > **Security upgrade recommended:** Version 1.18.2 fixes four privately reported security issues, including cross-site scripting in the note viewer and path traversal in note paths. Upgrading is strongly recommended for every installation. No configuration or database changes are required.
 
 ---
@@ -53,6 +54,7 @@ Then open your browser to: http://localhost:8080
 - `-v ./data:/data` — Stores all notes and settings in the `./data` folder
 - `-e ...` — Sets environment variables (auth type, username, password, secret key)
 
+> [!NOTE]
 > **`FLATNOTES_SECRET_KEY`** is required when using password or TOTP auth. It signs login tokens — if it changes, existing sessions are invalidated. Generate one with `openssl rand -hex 32`.
 
 ### Building Your Own Image
@@ -243,7 +245,8 @@ services:
       ENABLE_DATABASE: "true"
 ```
 
-> **Note:** The `version:` key is no longer needed — it's deprecated in Compose v2.
+> [!NOTE]
+> The `version:` key is no longer needed — it's deprecated in Compose v2.
 
 **Common commands:**
 
@@ -304,6 +307,7 @@ Your notes are stored in the `/data` volume:
 - **Docker:** Volume is mapped to `./data` on your host machine
 - **Manual:** Volume is at `/data` (or the `FLATNOTES_PATH` environment variable)
 
+> [!TIP]
 > **Back this up.** The `/data` folder holds everything — notes, settings, backups, and branding.
 
 ---
@@ -328,6 +332,7 @@ If exposing Flatnotes-Enhanced to the internet, use HTTPS via a reverse proxy:
 - **Caddy** — Simple, auto-HTTPS
 - **Nginx Proxy Manager** — GUI-based setup
 
+> [NOTE]
 > HTTPS matters for more than confidentiality: SSO callback URLs and the clipboard API both expect a secure context.
 
 ### Enable Two-Factor Authentication (TOTP)
@@ -383,6 +388,7 @@ notes.example.com {
 }
 ```
 
+> [!NOTE]
 > Running the reverse proxy in Docker? See [Docker Compose Examples](Docker-Compose-Examples) for the shared-network pattern.
 
 ---

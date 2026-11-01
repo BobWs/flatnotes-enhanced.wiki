@@ -473,7 +473,8 @@ To make saved searches available from the folder sidebar:
 2. Toggle **“Show saved searches in sidebar”** ON
 3. Saved searches appear in a collapsible section below your folders
 
-> **Note:** Saved searches store the exact query string. The substring-search preference does not alter saved queries.
+> [NOTE]
+> Saved searches store the exact query string. The substring-search preference does not alter saved queries.
 
 ---
 
@@ -659,7 +660,8 @@ Logo and favicon are UI-only; there is no environment variable equivalent.
 
 Click **Reset to defaults** to revert name, accent colour, logo, and favicon to stock Flatnotes-Enhanced.
 
-> **Note:** Logo and favicon are stored under `.flatnotes/brand/` and served through public endpoints (`/api/brand/logo`, `/api/brand/favicon`) so they appear on the login page before authentication.
+> [NOTE]
+> Logo and favicon are stored under `.flatnotes/brand/` and served through public endpoints (`/api/brand/logo`, `/api/brand/favicon`) so they appear on the login page before authentication.
 
 ---
 
@@ -713,6 +715,7 @@ These numbers update when you click **"Refresh"**.
 
 ### About & System Info
 
+> [NOTE]
 > **Security note (v1.18.2):** Attachment and branding responses now include `X-Content-Type-Options: nosniff`. HTML, SVG, and XML attachments additionally receive a sandboxing `Content-Security-Policy`. Images, PDFs, text files, and downloads behave as before. SVG images embedded in notes render as before.
 
 Three-column information display showing:
@@ -779,7 +782,8 @@ Default: **7 backups**
 
 ### Restoring from Backup
 
-⚠️ **Warning**: Restore is permanent. A safety backup is created automatically before restoring.
+> [WARNING]
+> **Warning**: Restore is permanent. A safety backup is created automatically before restoring.
 
 1. Find the backup in the list
 2. Click **"Restore"** button
@@ -895,7 +899,8 @@ The theme picker (Navbar/hamburger → Theme) replaces the old Light/Dark/System
 - Old Light/Dark preferences migrate automatically on first load.
 - A custom accent colour set in Branding overrides every theme's brand colour.
 
-> **Note:** The `body.theme-*` class applies the theme's CSS variables. Existing `.dark`-scoped styles continue to work.
+> [NOTE]
+> The `body.theme-*` class applies the theme's CSS variables. Existing `.dark`-scoped styles continue to work.
 
 ---
 

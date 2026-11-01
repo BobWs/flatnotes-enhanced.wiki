@@ -65,7 +65,8 @@ Restored to: work/report
 
 ### Permanently Deleting from Trash
 
-⚠️ **Warning**: This action cannot be undone!
+> [WARNING]
+> **Warning**: This action cannot be undone!
 
 **Delete One Note:**
 1. Go to **Trash** page
@@ -128,7 +129,8 @@ Tags added: #archived
 
 ### Permanently Deleting from Archive
 
-⚠️ **Warning**: Cannot be undone!
+> [WARNING]
+> **Warning**: Cannot be undone!
 
 **Delete One Note:**
 1. Go to **Archive** page

@@ -2,6 +2,7 @@
 
 Complete Docker Compose examples for common Flatnotes-Enhanced deployment scenarios. If you're brand new, start with the [Getting Started & Installation](Getting-Started-&-Installation) page — this page assumes you already know you want Compose.
 
+> [!NOTE]
 > **Notes that apply to every example below:**
 > **Security note:** Version 1.18.2 hardens attachment and branding responses, and enforces read-only mode at the API level. No compose file changes are needed. If you use `FLATNOTES_AUTH_TYPE=read_only`, state-changing requests now return `403`.
 > - All examples use `dockerbobw/flatnotes-enhanced:latest`. Pin to a specific version (e.g. `:v1.18.2`) if you prefer controlled upgrades.
@@ -42,6 +43,7 @@ docker compose up -d
 
 Then open http://localhost:8080.
 
+> [!NOTE]
 > `FLATNOTES_SECRET_KEY` should be a long random string. It signs login tokens — if it changes, existing sessions are invalidated. Generate one with `openssl rand -hex 32`.
 
 ---
@@ -104,6 +106,7 @@ docker compose up -d
 | `oidc_client_secret` | `OIDC_CLIENT_SECRET` |
 | `oauth_client_secret` | `OAUTH_CLIENT_SECRET` |
 
+> [!NOTE]
 > Secret files are read at container startup. If you rotate a secret, recreate the container (`docker compose up -d --force-recreate`) for the new value to take effect.
 
 ---
@@ -148,6 +151,7 @@ secrets:
 - When `FLATNOTES_AUTH_TYPE=oidc`, the login page shows a "Continue with OIDC" button instead of the password form.
 - If you don't need secrets, you can put `OIDC_CLIENT_SECRET` directly in `environment:` — the Docker secrets pattern is optional.
 
+> [!NOTE]
 > For GitHub OAuth instead of OIDC, use `AUTH_PROVIDER=github` with `OAUTH_CLIENT_ID`, `OAUTH_CLIENT_SECRET`, and `OAUTH_REDIRECT_URI`. See the [README's SSO section](https://github.com/BobWs/flatnotes-enhanced#-sso-configuration-oidc--oauth2).
 
 ---
@@ -254,6 +258,7 @@ secrets:
 
 The `/data/.flatnotes` subfolder is mounted from a **separate** host path. This keeps the database, branding, and backups outside the notes folder — useful if you sync notes elsewhere (e.g. Synology Drive, Dropbox) and don't want database or backup files syncing with them.
 
+> [!NOTE]
 > If you sync `/volume1/notes` to another machine, **don't** also sync `.flatnotes` — database files don't tolerate two instances writing at once. Point the second mount at a location that's excluded from sync.
 
 ### Adjusting paths

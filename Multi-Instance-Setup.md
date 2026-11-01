@@ -103,6 +103,7 @@ services:
       DATABASE_PATH: /data/.flatnotes/flatnotes.db
 ```
 
+> [TIP]
 > **Give each service a unique `hostname`.** Using the same hostname on both services causes confusing log entries and can cause network conflicts.
 
 ---
